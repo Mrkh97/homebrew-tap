@@ -65,3 +65,23 @@ Then open LightTrail from your Applications folder, move your mouse, and look fo
 If you installed LightTrail by hand before, add `--force` the first time so Homebrew can replace that copy.
 
 Needs macOS 13 Ventura or later, on Apple silicon or Intel. LightTrail is signed with a Developer ID and notarized by Apple, and the cask is updated automatically whenever a new release is published.
+
+## CueBar
+
+A floating macOS teleprompter that sits right under your webcam, highlights each word as you speak, and stays invisible when you share your screen. See the [project page](https://github.com/Mrkh97/cuebar) for how it works.
+
+```sh
+brew install --cask mrkh97/tap/cuebar
+```
+
+Then open CueBar from your Applications folder, press `Space` to start, and use `↑` / `↓` to adjust speaking speed in words per second.
+
+| | |
+|---|---|
+| Update | `brew upgrade --cask cuebar` |
+| Uninstall | `brew uninstall --cask cuebar` |
+| Uninstall and forget its settings | `brew uninstall --cask --zap cuebar` |
+
+If you installed CueBar by hand before, add `--force` the first time so Homebrew can replace that copy.
+
+Needs macOS 13 Ventura or later, on Apple silicon or Intel. CueBar is signed with a Developer ID and notarized by Apple, and the cask is updated automatically whenever a new release is published.
